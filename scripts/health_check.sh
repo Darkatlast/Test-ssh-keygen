@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # health_check.sh - simple system health check
 # Usage: ./health_check.sh [disk_limit%] [mem_limit%]
-
+# Simple Change
 DISK_LIMIT="${1:-80}"
 MEM_LIMIT="${2:-80}"
 SERVICES=("ssh" "nginx")
